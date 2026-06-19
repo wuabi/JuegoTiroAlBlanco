@@ -1,0 +1,142 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background:
+        linear-gradient(
+            135deg,
+            #020617,
+            #1e293b
+        );
+    font-family: Arial;
+}
+
+.juego {
+    text-align: center;
+    color: white;
+}
+
+h1 {
+    color: #38bdf8;
+    margin-bottom: 20px;
+    text-shadow:0 0 15px #38bdf8;
+}
+
+.panel {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+button {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+button:hover {
+    transform: scale(1.1);
+}
+
+#zonaJuego {
+    width: 700px;
+    height: 450px;
+    background: #0f172a;
+    border: 3px solid #38bdf8;
+    border-radius: 15px;
+    position: relative;
+    overflow: hidden;
+    box-shadow:    0 0 20px #38bdf8;
+}
+
+#objetivo {
+    width: 70px;
+    height: 70px;
+    background:radial-gradient(circle,white 10%,red 30%,darkred 70%);
+    border-radius: 50%;
+    position: absolute;
+    cursor: pointer;
+    animation: aparecer .2s;
+}
+
+@keyframes aparecer {
+    from {
+        transform: scale(0);
+    }
+    to {
+        transform: scale(1);
+    }
+}
+
+.explosion {
+    animation: explotar .3s;
+}
+
+@keyframes explotar {
+    100% {
+        transform: scale(2);
+        opacity: 0;
+    }
+}
+
+.modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, .8);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.modal-contenido {
+    background: #0f172a;
+    padding: 40px;
+    border-radius: 20px;
+    text-align: center;
+    color: white;
+    box-shadow:0 0 30px #38bdf8;
+    animation: entrada .5s ease;
+}
+
+.modal-contenido h2 {
+    color: #38bdf8;
+    margin-bottom: 20px;
+}
+
+.modal-contenido p {
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+.modal-contenido button {
+    background: #38bdf8;
+    color: #020617;
+    font-weight: bold;
+}
+
+@keyframes entrada {
+    from {
+        transform: scale(.5);
+        opacity: 0;
+    }
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}

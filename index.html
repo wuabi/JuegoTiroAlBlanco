@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tiro al Blanco</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="juego">
+        <h1>TIRO AL BLANCO</h1>
+
+        <div class="panel">
+            <div>
+                ⭐ Puntos:
+                <span id="puntos">0</span>
+            </div>
+
+            <div>
+                ⏱️ Tiempo:
+                <span id="tiempo">30</span>
+            </div>
+
+            <div>
+                🔥 Nivel:
+                <span id="nivel">1</span>
+            </div>
+        </div>
+
+        <button onclick="iniciarJuego()">Iniciar Juego</button>
+
+        <div id="zonaJuego">
+            <div id="objetivo"></div>
+        </div>
+
+        <div id="modalResultado" class="modal">
+
+            <div class="modal-contenido">
+
+                <h2>Juego Terminado</h2>
+
+                <p id="resultadoFinal"></p>
+
+                <button onclick="cerrarResultado()">Jugar de nuevo</button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
